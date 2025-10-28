@@ -1,5 +1,7 @@
 ## Chapter 7
 
+- Git log displays a list of all your commits made.
+
 -  Git log --oneline displays commit history in a condensed, one-line format per commit, making it easier to scan &  shows detailed information about each commit in the repository history.
 - After trying git log --graph, log --oneline & git log
    1. I realized log--graph draws an ascii graph of all my progress, log --oneline displays all my progress in one-line format and git log displays my progress in a detailed form.
