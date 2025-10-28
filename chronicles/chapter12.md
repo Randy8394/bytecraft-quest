@@ -1,8 +1,8 @@
 ## Chapter 12
 
 - $ git remote -v
-  1. origin  https://github.com/Randy8394/quest.git (fetch)
-  2. origin  https://github.com/Randy8394/quest.git (push)
+  1. origin  https://github.com/Randy8394/bytecraft-quest(fetch)
+  2. origin  https://github.com/Randy8394/bytecraft-quest(push)
 
   * I see a link to my remote repository on GitHub, which would be required during the push and fetch process.
 
@@ -10,8 +10,8 @@
 
 - $ git remote show origin <br>
   remote origin - Indicates the remote repository being described. origin is the conventional default name for the primary remote repository <br> 
-  Fetch URL: https://github.com/Randy8394/quest.git <br>
-  Push  URL: https://github.com/Randy8394/quest.git  - Git uses URL to fetch and push data onto the remote server.<br> 
+  Fetch URL: https://github.com/Randy8394/bytecraft-quest<br>
+  Push  URL: https://github.com/Randy8394/bytecraft-quest - Git uses URL to fetch and push data onto the remote server.<br> 
   HEAD branch: master - Denotes which branch is considered the default when cloning the repository<br>
 
 

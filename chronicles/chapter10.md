@@ -3,3 +3,4 @@ Why -am is faster?
 
 In what Instance won't -am work?
 - commit -m won't work when files have not been tracked yet by git.
+- ![chapter10.PNG](images/chapter10.PNG)

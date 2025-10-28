@@ -10,3 +10,5 @@
   1. git log: Recommended when inspecting individual commits or investigating issues.
   2. git log --oneline: Useful in large repositories where full commit details are overwhelming.
   3. git log --graph: Particularly helpful in collaborative projects with multiple developers and long-lived branches.
+
+- ![chapter07.PNG](images/chapter07.PNG)
